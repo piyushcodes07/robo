@@ -1,0 +1,9 @@
+.env
+# Audio files in src directory
+podcast_llm/*.mp3
+
+# Markdown files in src directory
+podcast_llm/*.md
+
+.temp_audio/
+.checkpoints/
